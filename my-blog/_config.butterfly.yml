@@ -1,0 +1,276 @@
+# --------------------------------------
+# Hexo Butterfly Theme Configuration
+# 蓝灰色主题定制版
+# --------------------------------------
+
+# --------------------------------------
+# Navigation Settings
+# --------------------------------------
+
+nav:
+  logo:
+  display_title: true
+  display_post_title: true
+  fixed: true
+
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+
+# --------------------------------------
+# Code Blocks Settings
+# --------------------------------------
+
+code_blocks:
+  theme: darker
+  macStyle: true
+  height_limit: false
+  word_wrap: false
+  copy: true
+  language: true
+  shrink: false
+  fullpage: false
+
+# Social media links
+social:
+  fab fa-github: https://github.com/xxxxx || Github || '#24292e'
+  fas fa-envelope: mailto:xxxxxx@gmail.com || Email || '#4a7dbe'
+
+# --------------------------------------
+# Image Settings
+# --------------------------------------
+
+favicon: /img/favicon.png
+
+avatar:
+  img: /img/butterfly-icon.png
+  effect: false
+
+disable_top_img: false
+default_top_img:
+
+index_img: /img/background.jpg
+archive_img:
+tag_img:
+category_img:
+
+footer_img: /img/background.jpg
+
+background:
+
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+
+# --------------------------------------
+# Error Page Settings
+# --------------------------------------
+
+error_404:
+  enable: true
+  subtitle: 'Page Not Found'
+  background: /img/404.jpg
+
+# --------------------------------------
+# Post Settings
+# --------------------------------------
+
+post_meta:
+  page:
+    date_type: both
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+  post:
+    date_type: both
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+
+# --------------------------------------
+# Footer Settings
+# --------------------------------------
+
+footer:
+  owner:
+    enable: true
+    since: 2025
+  copyright:
+    enable: true
+    version: true
+  custom_text:
+
+# --------------------------------------
+# Aside Settings
+# --------------------------------------
+
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  card_author:
+    enable: true
+    description:
+    button:
+      enable: true
+      icon: fab fa-github
+      text: Follow Me
+      link: https://github.com/xxxxxx
+  card_announcement:
+    enable: true
+    content: This is my Blog
+  card_recent_post:
+    enable: true
+    limit: 5
+    sort: date
+  card_categories:
+    enable: true
+    limit: 8
+    expand: none
+    sort_order: none
+  card_tags:
+    enable: true
+    limit: 40
+    color: false
+    orderby: random
+    order: 1
+    sort_order: none
+  card_archives:
+    enable: true
+    type: monthly
+    format: MMMM YYYY
+    order: -1
+    limit: 8
+    sort_order: none
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+    sort_order: none
+
+# --------------------------------------
+# Rightside Settings
+# --------------------------------------
+
+rightside_item_order:
+  enable: false
+  hide: readmode,translate,darkmode,hideAside,toc,chat,comment
+
+# --------------------------------------
+# Darkmode Settings
+# --------------------------------------
+
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: false
+
+# --------------------------------------
+# Theme Color Settings
+# --------------------------------------
+
+theme_color:
+  enable: true
+  main: "#5a7a8a"
+  paginator: "#5a7a8a"
+  button_hover: "#3d5a6b"
+  text_selection: "#8ab4c4"
+  meta_theme_color_light: "#f0f4f8"
+  meta_theme_color_dark: "#1a2025"
+
+# --------------------------------------
+# Font Settings
+# --------------------------------------
+
+font:
+  global-font-size:
+  code-font-size:
+  font-family:
+  code-font-family:
+
+# --------------------------------------
+# CDN Settings
+# --------------------------------------
+
+CDN:
+  use: jsdelivr
+
+# --------------------------------------
+# Mask Settings
+# --------------------------------------
+
+mask:
+  header: false
+  footer: false
+
+# --------------------------------------
+# Loading Animation
+# --------------------------------------
+
+preloader:
+  enable: false
+  source: 1
+  pace_css_url:
+
+# --------------------------------------
+# Other Settings
+# --------------------------------------
+
+canonical: true
+seo: true
+auto_scroll: false
+
+# Lazyload
+lazyload:
+  enable: true
+
+# Open Graph
+Open_Graph_meta:
+  enable: true
+  option:
+
+# Google Analytics
+google_analytics:
+
+# Baidu Analytics
+baidu_analytics:
+
+# Busuanzi
+busuanzi:
+  enable: true
+
+# Comments
+comments:
+  use:
+
+# Search
+local_search:
+  enable: true
+  preload: false
+  CDN:
+
+# Math
+math:
+  enable: false
+
+# Mermaid
+mermaid:
+  enable: false
+
+# Chart
+chart:
+  enable: false
+
+# Adsense
+google_adsense:
+  enable: false
+
+# PWA
+pwa:
+  enable: false
